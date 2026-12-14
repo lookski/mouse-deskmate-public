@@ -1,0 +1,31 @@
+# Build outputs and local settings
+/dist/
+/checks/
+bin/
+obj/
+.vs/
+.dsh/
+*.exe
+*.pdb
+*.zip
+*.user
+*.log
+*.bak
+*.xml
+# Local art and drafts
+/album/
+/art/
+/style-lab/
+/skins/raw/
+/重绘对照/
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+credentials*
+auth.json
